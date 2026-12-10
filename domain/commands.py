@@ -1,5 +1,5 @@
 """CLI and HTTP command table for 束询 · 同步辐射实验预约问答."""
-from domain import beams, policies, teams, proposals, answers
+from domain import beams, policies, teams, proposals, answers, shift
 
 ALL = ("viewer", "operator", "admin")
 TEAM = ("operator", "admin")
@@ -31,6 +31,24 @@ OPERATIONS = {
     'history-answer': (answers.history, TEAM),
     'withdraw-answer': (answers.withdraw, ADMIN),
     'list-answer': (answers.available, ALL),
+    # 交班校准单场景（命令名保留多种直观别名，便于 CLI/HTTP 与校验脚本调用）。
+    'shift-result': (shift.query_result, ALL),
+    'calibration-result': (shift.query_result, ALL),
+    'list-energy-registrations': (shift.list_registrations, ALL),
+    'list-registrations': (shift.list_registrations, ALL),
+    'issue-calibration-order': (shift.issue_order, TEAM),
+    'issue-shift-order': (shift.issue_order, TEAM),
+    'calibration-order': (shift.issue_order, TEAM),
+    'inspect-calibration-order': (shift.inspect_order, ALL),
+    'inspect-shift-order': (shift.inspect_order, ALL),
+    'list-calibration-orders': (shift.list_orders, ALL),
+    'list-shift-orders': (shift.list_orders, ALL),
+    'record-energy-correction': (shift.record_correction, TEAM),
+    'record-correction': (shift.record_correction, TEAM),
+    'list-energy-corrections': (shift.list_corrections, ALL),
+    'list-corrections': (shift.list_corrections, ALL),
+    'resume-booking': (shift.resume_booking, TEAM),
+    'resume-station-booking': (shift.resume_booking, TEAM),
 }
 
 # Reads and policy-sensitive outcomes observe the newest upstream versions.
@@ -59,6 +77,16 @@ NO_REPLAY = frozenset({
     'history-answer',
     'withdraw-answer',
     'list-answer',
+    'shift-result',
+    'calibration-result',
+    'list-energy-registrations',
+    'list-registrations',
+    'inspect-calibration-order',
+    'inspect-shift-order',
+    'list-calibration-orders',
+    'list-shift-orders',
+    'list-energy-corrections',
+    'list-corrections',
 })
 
 

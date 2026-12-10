@@ -1,0 +1,548 @@
+{
+  "booking_holds": [
+    {
+      "created_at": "2026-12-10 16:57:13",
+      "id": 1,
+      "order_ref": "CO-S1",
+      "reason": "校准单 CO-S1 签发：乙站 校准期间暂停受理新提案",
+      "resume_reason": null,
+      "resumed_at": null,
+      "shift_id": "S1",
+      "station_ref": "beam-yi",
+      "status": "suspended"
+    }
+  ],
+  "booking_suspensions": [
+    {
+      "created_at": "2026-12-10 16:57:13",
+      "id": 1,
+      "order_ref": "CO-S1",
+      "reason": "校准单 CO-S1 签发：乙站 校准期间暂停受理新提案",
+      "resume_reason": null,
+      "resumed_at": null,
+      "shift_id": "S1",
+      "station_ref": "beam-yi",
+      "status": "suspended"
+    }
+  ],
+  "decision": {
+    "actions": [
+      {
+        "affected_records": 64,
+        "reason": "systematic_bias",
+        "record_count": 64,
+        "station_name": "乙站",
+        "station_ref": "beam-yi",
+        "systematic_offset_grids": -10.0,
+        "type": "calibrate_station"
+      }
+    ],
+    "kind": "calibration",
+    "risks": [
+      {
+        "deviation_grids": 20,
+        "experiment_ref": "bing-exp-037",
+        "kind": "isolated_experiment",
+        "reading": 860,
+        "required_action": "重做 bing-exp-037 那次实验，并把更正记录留给下一班",
+        "risk": "丙站 bing-exp-037 仅一笔读数 860（比标称高 20 格，超过 ±5 格），其余 63 笔正常；若该异常实验不重做、更正不入账，这笔越限登记会一直留在光束站记录里，形成尖峰并污染班分汇总与质控判断，还可能被预约复核或校准溯源引用；若重做后偏差复现，才说明是站级故障，需要下一轮校准名额处理。",
+        "seq": 37,
+        "station_name": "丙站",
+        "station_ref": "beam-bing"
+      }
+    ],
+    "selected": {
+      "disposition": "calibrate_station",
+      "distribution_text": "830×64",
+      "fault_kind": "systematic_bias",
+      "max_abs_deviation_grids": 10,
+      "max_deviation_grids": -10,
+      "max_reading": 830,
+      "mean_reading": 830.0,
+      "min_deviation_grids": -10,
+      "min_reading": 830,
+      "out_of_tolerance_count": 64,
+      "out_of_tolerance_experiments": [
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-001",
+          "reading": 830,
+          "seq": 1,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-002",
+          "reading": 830,
+          "seq": 2,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-003",
+          "reading": 830,
+          "seq": 3,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-004",
+          "reading": 830,
+          "seq": 4,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-005",
+          "reading": 830,
+          "seq": 5,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-006",
+          "reading": 830,
+          "seq": 6,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-007",
+          "reading": 830,
+          "seq": 7,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-008",
+          "reading": 830,
+          "seq": 8,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-009",
+          "reading": 830,
+          "seq": 9,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-010",
+          "reading": 830,
+          "seq": 10,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-011",
+          "reading": 830,
+          "seq": 11,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-012",
+          "reading": 830,
+          "seq": 12,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-013",
+          "reading": 830,
+          "seq": 13,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-014",
+          "reading": 830,
+          "seq": 14,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-015",
+          "reading": 830,
+          "seq": 15,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-016",
+          "reading": 830,
+          "seq": 16,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-017",
+          "reading": 830,
+          "seq": 17,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-018",
+          "reading": 830,
+          "seq": 18,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-019",
+          "reading": 830,
+          "seq": 19,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-020",
+          "reading": 830,
+          "seq": 20,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-021",
+          "reading": 830,
+          "seq": 21,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-022",
+          "reading": 830,
+          "seq": 22,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-023",
+          "reading": 830,
+          "seq": 23,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-024",
+          "reading": 830,
+          "seq": 24,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-025",
+          "reading": 830,
+          "seq": 25,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-026",
+          "reading": 830,
+          "seq": 26,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-027",
+          "reading": 830,
+          "seq": 27,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-028",
+          "reading": 830,
+          "seq": 28,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-029",
+          "reading": 830,
+          "seq": 29,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-030",
+          "reading": 830,
+          "seq": 30,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-031",
+          "reading": 830,
+          "seq": 31,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-032",
+          "reading": 830,
+          "seq": 32,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-033",
+          "reading": 830,
+          "seq": 33,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-034",
+          "reading": 830,
+          "seq": 34,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-035",
+          "reading": 830,
+          "seq": 35,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-036",
+          "reading": 830,
+          "seq": 36,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-037",
+          "reading": 830,
+          "seq": 37,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-038",
+          "reading": 830,
+          "seq": 38,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-039",
+          "reading": 830,
+          "seq": 39,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-040",
+          "reading": 830,
+          "seq": 40,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-041",
+          "reading": 830,
+          "seq": 41,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-042",
+          "reading": 830,
+          "seq": 42,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-043",
+          "reading": 830,
+          "seq": 43,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-044",
+          "reading": 830,
+          "seq": 44,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-045",
+          "reading": 830,
+          "seq": 45,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-046",
+          "reading": 830,
+          "seq": 46,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-047",
+          "reading": 830,
+          "seq": 47,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-048",
+          "reading": 830,
+          "seq": 48,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-049",
+          "reading": 830,
+          "seq": 49,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-050",
+          "reading": 830,
+          "seq": 50,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-051",
+          "reading": 830,
+          "seq": 51,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-052",
+          "reading": 830,
+          "seq": 52,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-053",
+          "reading": 830,
+          "seq": 53,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-054",
+          "reading": 830,
+          "seq": 54,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-055",
+          "reading": 830,
+          "seq": 55,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-056",
+          "reading": 830,
+          "seq": 56,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-057",
+          "reading": 830,
+          "seq": 57,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-058",
+          "reading": 830,
+          "seq": 58,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-059",
+          "reading": 830,
+          "seq": 59,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-060",
+          "reading": 830,
+          "seq": 60,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-061",
+          "reading": 830,
+          "seq": 61,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-062",
+          "reading": 830,
+          "seq": 62,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-063",
+          "reading": 830,
+          "seq": 63,
+          "station_ref": "beam-yi"
+        },
+        {
+          "deviation_grids": -10,
+          "experiment_ref": "yi-exp-064",
+          "reading": 830,
+          "seq": 64,
+          "station_ref": "beam-yi"
+        }
+      ],
+      "reading_histogram": {
+        "830": 64
+      },
+      "record_count": 64,
+      "shift_score": 83.0,
+      "shift_score_text": "83",
+      "station_name": "乙站",
+      "station_ref": "beam-yi",
+      "sum_reading": 53120,
+      "systematic_offset_grids": -10.0,
+      "tolerance_grids": 5,
+      "verdict": "out_of_limit"
+    },
+    "selection_reason": "乙站（beam-yi）64 笔登记全部为 830，整班系统性低 10 格，每一次测量都受同一偏移影响，属于站级能量刻度/基准漂移，只有校准能消除；甲站班分 84 与标称一致且恰在 ±5 格边界、判合格，丙站仅 1 笔单次实验异常、规程要求重做实验而非全站校准；下一班仅够校一站，故唯一校准名额授予乙站。",
+    "summary": "选中 乙站 校准；另一越限站风险 1 项已在单上列明。"
+  },
+  "document_markdown": "# 光束站交班校准单\n\n- 校准单编号：`CO-S1`\n- 当班班次：`S1`（移交下一班 `S2` 执行）\n- 签发角色：operator；签发时间（UTC）：2026-12-10 16:57:13\n- 标称读数：840（登记记 84 分；10 个读数单位记 1 分）\n- 合格判据：每笔能量登记偏离标称不超过 5 格，即读数区间 [835, 845]（“五格以内”含第 5 格边界）\n- 校准名额：1 站（下一班只够校准一座光束站）\n\n## 一、三座光束站各 64 笔登记核验\n\n| 光束站 | 读数分布（笔数） | 班分（64 笔均值÷10） | 偏离区间（格） | 越限笔数 | 判定与处置 |\n|---|---|---|---|---|---|\n| 甲站 `beam-jia` | 835×32、845×32 | 84 分 | -5 ~ +5（最大绝对 5） | 0 | 合格（在 ±5 格以内，含边界）；无需处置，校准名额留给越限站 |\n| 乙站 `beam-yi` | 830×64 | 83 分 | -10 ~ -10（最大绝对 10） | 64 | 越限；选中：全站校准 |\n| 丙站 `beam-bing` | 840×63、860×1 | 84.03125 分 | +0 ~ +20（最大绝对 20） | 1 | 越限；不占校准名额：重做该次实验 |\n\n> **班分口径核对（甲站）**：835 这笔单次读数换算为 83.5 分，那只是低值单次登记分，不是整班班分。甲站 835、845 各 32 次完全对称，64 笔均值读数恰为 840，**甲站班分应是 84 分**；两端读数 835/845 距标称恰为 5 格，按“五格以内”含边界判合格，因此校准名额不留给甲站。\n\n## 二、校准决定\n\n**选中校准站：乙站（`beam-yi`）。**\n\n乙站（beam-yi）64 笔登记全部为 830，整班系统性低 10 格，每一次测量都受同一偏移影响，属于站级能量刻度/基准漂移，只有校准能消除；甲站班分 84 与标称一致且恰在 ±5 格边界、判合格，丙站仅 1 笔单次实验异常、规程要求重做实验而非全站校准；下一班仅够校一站，故唯一校准名额授予乙站。\n\n停站措施：自本单 `CO-S1` 签发之时起，乙站的预约规程暂停受理新提案（提案命令返回 `booking_suspended`）；甲站、丙站预约规程照常。校准单按班次幂等：重试签发只查回原单，不重复建单、不重复停站。\n\n## 三、另一座越限站的残留风险\n\n1. **丙站｜bing-exp-037（第 37 号实验）**\n   - 事实：读数 860，偏离标称 +20 格\n   - 规定动作：重做 bing-exp-037 那次实验，并把更正记录留给下一班\n   - 残留风险：丙站 bing-exp-037 仅一笔读数 860（比标称高 20 格，超过 ±5 格），其余 63 笔正常；若该异常实验不重做、更正不入账，这笔越限登记会一直留在光束站记录里，形成尖峰并污染班分汇总与质控判断，还可能被预约复核或校准溯源引用；若重做后偏差复现，才说明是站级故障，需要下一轮校准名额处理。\n\n## 四、晚到更正与下一班交接\n\n1. 本单签发之后到达的更正记录（`record-energy-correction`）只进入 `energy_corrections` 队列，状态为 `deferred`，注明转入下一班，**不回改原始登记、不重签本单**。\n2. 值班员重试签发同一班次时，系统按 `shift_id` 查回原单（同一 `order_ref`），暂停记录保持一条，不会重复停站。\n3. 下一班（`S2`）复核时，若三座站全部登记都在 ±5 格以内，则签发 `kind=empty` 的空单交班，不暂停任何站；若仍有系统性越限，再按同一选站规则开新单。\n\n— 本单由束询交班校准流程生成；查询当班校准结果见 `shift-result`，100 次连查至少 95 次耗时不超过 8 毫秒。\n",
+  "issued_at": "2026-12-10 16:57:13",
+  "issued_by": "operator",
+  "kind": "calibration",
+  "late_corrections": [],
+  "next_shift_id": "S2",
+  "nominal_reading": 840,
+  "nominal_score": 84,
+  "order_ref": "CO-S1",
+  "replayed": false,
+  "retry_count": 0,
+  "selected_station_name": "乙站",
+  "selected_station_ref": "beam-yi",
+  "shift_id": "S1",
+  "stations": [],
+  "status": "issued",
+  "tolerance_grids": 5
+}

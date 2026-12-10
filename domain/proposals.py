@@ -7,6 +7,7 @@ import unicodedata
 from domain.contract import require_bool, require_text, require_int
 from domain import teams as teams_module
 from domain import beams as beams_module
+from domain import shift as shift_module
 from runtime.errors import BusinessError
 
 
@@ -55,6 +56,12 @@ def apply(conn, body, role):
     beams = beams_module.read_live(conn, require_text(body, 'beams', limit=80))
     if beams is None:
         raise BusinessError("Unavailable beams reference", code="stale_reference")
+    suspension = shift_module.active_hold(conn, beams["ref"])
+    if suspension is not None:
+        raise BusinessError(
+            f"校准单 {suspension['order_ref']} 已签发：{beams['station']}的预约规程暂停受理新提案",
+            409, code="booking_suspended",
+        )
     outcome = derive(conn, team_key, beam_key, hours, teams, beams)
     record = {
         'team_key': team_key,
